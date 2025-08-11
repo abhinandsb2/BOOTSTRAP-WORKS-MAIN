@@ -1,0 +1,75 @@
+*
+{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: Verdana, sans-serif;
+     overflow-x: hidden;
+}
+.navbar-brand
+{
+    letter-spacing: 0.3rem;
+}
+.navbar-brand:hover
+{
+    background-color:rgb(207, 205, 205);
+}
+.navbar ul li a
+{
+    font-weight: bold;
+}
+.navbar ul li:hover
+{
+    background-color: rgb(207, 205, 205);
+}
+.coverpage
+{
+    height: 100vh;
+    background-image: url(https://www.w3schools.com/w3images/architect.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.cover-text
+{
+    position:absolute;
+    top:50%;
+    left: 40%;
+    font-size: 36px;
+    color:white;
+    letter-spacing: 0.3rem;
+}
+.br-box
+{
+    padding: 10px 15px;
+    background-color: rgba(0,0,0,0.7);
+    font-weight: bolder;
+}
+.card-img-overlay .tag
+{
+    background-color: black;
+    color:white;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+    position: absolute;
+    top:0;
+    left:0;
+}
+.card img
+{
+    width:300px;
+    height: 200px;
+}
+.team-card img
+{
+    width:100%;
+}
+.team-card .card-body
+{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+footer
+{
+     height: 90px; 
+}
